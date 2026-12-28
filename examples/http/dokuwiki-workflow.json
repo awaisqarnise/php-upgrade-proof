@@ -1,0 +1,4 @@
+{"requests":[
+ {"id":"rendered","path":"/doku.php?id=proofpilot","status":200,"contains":["Upgrade proof page 004217","preserve the reference ID 004217","Alpha","Beta"],"compare":"assertions"},
+ {"id":"raw-export","path":"/doku.php?id=proofpilot&do=export_raw","status":200,"contains":["====== Upgrade proof page 004217 ======","preserve the reference ID 004217"],"compare":"exact"}
+]}

@@ -1,0 +1,6 @@
+{
+  "requests": [
+    {"id": "published", "path": "/en/info", "status": 200, "contains": ["<h1>Proof pilot public heading 004217</h1>"], "compare": "exact"},
+    {"id": "draft", "path": "/en/draft-pilot", "status": 404, "absent": ["Proof pilot private draft 004218"], "compare": "exact"}
+  ]
+}
