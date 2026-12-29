@@ -1,0 +1,27 @@
+name: Workflow example
+description: Share a real upgrade workflow this tool should handle
+title: "[example]: "
+labels: ["example"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us about a workflow you would want to verify during an upgrade.
+        Public projects or original examples only. No private or employer code.
+  - type: input
+    id: project
+    attributes:
+      label: Project and versions
+      placeholder: "Some public app 1.x on PHP 5.6 to PHP 8.4"
+  - type: textarea
+    id: workflow
+    attributes:
+      label: The workflow
+      description: What does a user or script do, and what output matters?
+    validations:
+      required: true
+  - type: textarea
+    id: silent
+    attributes:
+      label: What could change silently?
+      description: For example leading zeros, date parsing, encoding, missing page content.

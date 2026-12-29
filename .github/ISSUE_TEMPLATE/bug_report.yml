@@ -1,0 +1,50 @@
+name: Bug report
+description: A crash, a false match, or a false difference
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please use synthetic data only.
+        Do not attach private code, real customer data, or baseline files.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened?
+      options:
+        - False match (output changed but the tool said it matched)
+        - False difference (output is the same but the tool reported a change)
+        - Crash or exit code 2 on a valid setup
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: A minimal PHP script, the input, and the exact commands.
+      render: sh
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Include the tool output and exit code.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Tool version, Python version, PHP version(s), OS, Docker or --php-bin.
+      placeholder: "v0.1.0, Python 3.11, PHP 5.6.40 and 8.4.28, Ubuntu 24.04, Docker"
+    validations:
+      required: true

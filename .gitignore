@@ -19,3 +19,8 @@ __pycache__/
 *.phar
 *-baseline.json
 baseline.json
+
+# No-Docker quickstart copies
+/old-app/
+/same-app/
+/upgraded-app/
