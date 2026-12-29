@@ -28,5 +28,4 @@ independent behavior verification, not a claim of model superiority.
 The clean release tree passed 21 automated tests on Python 3.11. An offline
 wheel was built and installed into a fresh virtual environment; its installed
 CLI reproduced the public Markdown 94-byte match and its installed HTTP
-command matched the real upgraded DokuWiki contract. GitHub CI is configured
-but has not yet run (the repository has not been published).
+command matched the real upgraded DokuWiki contract. After publication, [GitHub Actions](https://github.com/awaisqarnise/php-upgrade-proof/actions/runs/52413101596) confirmed all 21 tests pass on Python 3.9, 3.11, and 3.13 using Ubuntu 24.04. The original Ubuntu-latest runner did not provide Python 3.9; the matrix was pinned to a compatible runner.

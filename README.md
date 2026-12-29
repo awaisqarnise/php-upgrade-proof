@@ -1,5 +1,7 @@
 # PHP Upgrade Proof
 
+[![Tests](https://github.com/awaisqarnise/php-upgrade-proof/actions/workflows/tests.yml/badge.svg)](https://github.com/awaisqarnise/php-upgrade-proof/actions/workflows/tests.yml)
+
 **Your AI coding agent says the upgrade works. Does it still behave the same?**
 
 PHP Upgrade Proof captures one real CLI or local HTTP workflow before an upgrade
@@ -19,9 +21,11 @@ return 200; PHP Upgrade Proof rejects it. Try the reproducible demo.
 
 ## Install and use
 
-Python 3.9+; no runtime Python dependencies.
+Python 3.9+; no runtime Python dependencies. Install from source (or download the wheel from the GitHub Releases page). This preview is not published to PyPI.
 
 ```sh
+git clone https://github.com/awaisqarnise/php-upgrade-proof.git
+cd php-upgrade-proof
 python3 -m pip install .
 php-upgrade-proof --help
 ```
